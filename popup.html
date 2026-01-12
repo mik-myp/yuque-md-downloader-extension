@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yuque → Markdown</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="title">
+        <h1>Yuque → Markdown 下载器</h1>
+        <div class="badge">MV3</div>
+      </div>
+
+      <div class="help">
+        在语雀文档页打开插件，输入 <span class="mono">book_id</span>，点击按钮即可拉取
+        <span class="mono">/api/docs</span> 并下载 Markdown。
+      </div>
+
+      <div class="row">
+        <label>
+          book_id
+          <input id="bookId" placeholder="例如：41382127" inputmode="numeric" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="downloadBtn">拉取并下载 Markdown</button>
+        <button id="copyBtn" class="secondary">仅复制 Markdown 到剪贴板</button>
+      </div>
+
+      <div id="status" class="status">等待操作…</div>
+    </div>
+
+    <script src="lakeToMarkdown.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
+

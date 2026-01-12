@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Yuque → Markdown Downloader",
+  "version": "0.1.0",
+  "description": "Fetch Yuque doc JSON via /api/docs and download Markdown converted from lake content.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Yuque → Markdown"
+  }
+}
+
